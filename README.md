@@ -2,6 +2,16 @@
 
 Arquivos que o jogo instalado baixa para se atualizar.
 
+## 0.9.5: Música nova no rádio
+24/12/2026
+
+- Cinco músicas próprias que se revezam: bossa, samba e chorinho, com flauta, violão e vibrafone
+- No Natal tocam também duas canções natalinas, e a festa junina ganhou o seu baião
+- Um botão com a nota musical liga e desliga a música sem abrir o menu
+- Nas Opções dá para ver o nome da música e trocar
+- O Caramelo agora late como cachorro de verdade
+- No celular, o jogo já começa em 90% do tamanho. Quem escolheu outro continua com o seu
+
 ## 0.9.4: Som no iPhone
 24/12/2026
 
