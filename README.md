@@ -2,6 +2,12 @@
 
 Arquivos que o jogo instalado baixa para se atualizar.
 
+## 0.9.10: Elevador no lugar certo
+24/12/2026
+
+- O elevador do mercadinho agora fica ao lado da entrada, embutido na parede
+- A loja ganhou um pouco mais de espaço, e seus móveis continuam na mesma ordem
+
 ## 0.9.9: Agora em inglês
 24/12/2026
 
