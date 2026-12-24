@@ -2,6 +2,11 @@
 
 Arquivos que o jogo instalado baixa para se atualizar.
 
+## 0.9.4: Som no iPhone
+24/12/2026
+
+- No iPhone e no iPad, o som sai mesmo com o aparelho no silencioso. Para calar o jogo, use as Opções
+
 ## 0.9.3: A loja viva
 24/12/2026
 
