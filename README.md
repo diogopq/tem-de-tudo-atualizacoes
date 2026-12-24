@@ -2,6 +2,15 @@
 
 Arquivos que o jogo instalado baixa para se atualizar.
 
+## 0.10.0: O barzinho do porão
+24/12/2026
+
+- No nível 8 dá para reabrir o porão: um barzinho com palco, chopeira e mesa de sinuca
+- Escolha entre samba, forró, chorinho e MPB. A pista do dia conta que turma vem
+- Segure para tirar o chopp e solte na hora do colarinho
+- Uma bandeja serve várias mesas na mesma volta. Com todo mundo servido, o bar canta junto
+- Bebida alcoólica é só para os adultos do bairro. Criança toma guaraná ou caldo de cana
+
 ## 0.9.10: Elevador no lugar certo
 24/12/2026
 
