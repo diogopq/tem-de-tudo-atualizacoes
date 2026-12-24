@@ -2,6 +2,13 @@
 
 Arquivos que o jogo instalado baixa para se atualizar.
 
+## 0.9.8: O caderno da vó Filó
+24/12/2026
+
+- No nível 3, o caderno da vó aparece numa prateleirinha da parede. Toque para ler
+- As receitas, os vizinhos e a história do prédio vão se escrevendo enquanto você joga
+- Cada página completa traz uma lembrança da vó para enfeitar a loja
+
 ## 0.9.7: Horta na janela
 24/12/2026
 
