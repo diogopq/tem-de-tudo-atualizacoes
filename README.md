@@ -2,6 +2,14 @@
 
 Arquivos que o jogo instalado baixa para se atualizar.
 
+## 0.9.1: Do tamanho que você gosta
+24/12/2026
+
+- Nas Opções dá para diminuir ou aumentar os botões e textos
+- A loja também muda de tamanho, para ver mais dela de uma vez
+- Quem baixa para Windows agora recebe um instalador
+- Consertado: os pedidos do Mural apareciam cortados
+
 ## 0.9.0: As portas se abrem
 24/12/2026
 
