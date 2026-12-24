@@ -2,6 +2,16 @@
 
 Arquivos que o jogo instalado baixa para se atualizar.
 
+## 0.9.3: A loja viva
+24/12/2026
+
+- É Natal no prédio da vó Filó: árvore, luzinhas, música e o caramelo de gorro
+- O tempo aparece na rua: chuva com guarda-chuva, calorão com carrinho de picolé, manhã fria com cachecol
+- O quadro Hoje, ao lado da porta, conta o que está acontecendo no bairro
+- Um toque enche a prateleira toda e outro abre todas as caixas, sem segurar
+- As dicas fazem o que dizem: é só tocar nelas
+- Pix e cartão se resolvem sozinhos no caixa. Só o troco pede a sua ajuda
+
 ## 0.9.2: Mais espaço na tela
 24/12/2026
 
