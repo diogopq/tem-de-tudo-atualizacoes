@@ -2,6 +2,15 @@
 
 Arquivos que o jogo instalado baixa para se atualizar.
 
+## 0.9.7: Horta na janela
+24/12/2026
+
+- A partir do nível 4, vasos na janela para plantar cheiro-verde, hortelã ou pimenta
+- Um toque colhe e rega tudo. Quem esquece não perde a planta, ela só espera
+- A colheita vai para a cestinha do balcão ou fica guardada para mimos
+- Mande uma erva de mimo num pedido e descubra a preferida de cada vizinho
+- Chuva rega sozinha, e no calorão as plantas crescem mais rápido
+
 ## 0.9.6: Alô, mercadinho!
 24/12/2026
 
