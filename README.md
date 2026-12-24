@@ -2,6 +2,12 @@
 
 Arquivos que o jogo instalado baixa para se atualizar.
 
+## 0.9.9: Agora em inglês
+24/12/2026
+
+- O jogo inteiro em inglês: textos, falas, placas e os recados da vó
+- Ele escolhe a língua do seu aparelho, e dá para trocar no menu ou nas Opções
+
 ## 0.9.8: O caderno da vó Filó
 24/12/2026
 
