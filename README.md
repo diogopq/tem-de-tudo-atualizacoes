@@ -2,6 +2,12 @@
 
 Arquivos que o jogo instalado baixa para se atualizar.
 
+## 0.9.2: Mais espaço na tela
+24/12/2026
+
+- No Windows, o jogo não abre mais tão ampliado em monitores grandes. Se você tinha mudado o tamanho nas Opções, confira de novo
+- O jogo procura versões novas também enquanto está aberto
+
 ## 0.9.1: Do tamanho que você gosta
 24/12/2026
 
