@@ -2,6 +2,17 @@
 
 Arquivos que o jogo instalado baixa para se atualizar.
 
+## 0.9.6: Alô, mercadinho!
+24/12/2026
+
+- O latido do Caramelo agora é de um cachorro de verdade
+- Telefone no mercadinho a partir do nível 2: a vizinhança liga, você separa a sacola e a pessoa vem buscar
+- No nível 5, Rafa entra para a equipe e leva as entregas de bicicleta. Duas sacolas para a mesma rua rendem mais
+- Quem compra em um andar pode passar no outro antes de ir embora
+- O caixa só passa as compras quando tem alguém nele
+- O pão francês agora é só da padaria. No mercadinho entrou a goiaba
+- O ventilador da parede ganhou uma grade de verdade e está sempre girando
+
 ## 0.9.5: Música nova no rádio
 24/12/2026
 
