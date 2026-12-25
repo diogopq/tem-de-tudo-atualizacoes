@@ -2,6 +2,14 @@
 
 Arquivos que o jogo instalado baixa para se atualizar.
 
+## 0.12.0: O bairro de olho na loja
+25/12/2026
+
+- Agora o preço é seu: no Atacado, na aba Preços, faça promoção ou cobre um pouco mais. Se exagerar, vão achar caro
+- O mercadinho ganhou fama: dias bem cuidados trazem mais clientes, e dias ruins afastam
+- De manhã, alguém do bairro já espera na porta. Toque na pessoa para dar bom dia
+- Nem todo dia sai como o combinado. Fique de olho, e faça carinho no Caramelo antes de abrir
+
 ## 0.11.1: Um dia mais tranquilo
 25/12/2026
 
