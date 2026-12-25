@@ -2,6 +2,13 @@
 
 Arquivos que o jogo instalado baixa para se atualizar.
 
+## 0.11.1: Um dia mais tranquilo
+25/12/2026
+
+- O dia dura bem mais: os clientes chegam com calma e sobra tempo para arrumar a loja
+- O relógio agora anda devagar e sempre, sem pular quando alguém entra
+- A próxima meta e a aposta do dia agora saem da frente em qualquer tela. Para rever a meta, abra o Mural, na aba Missões
+
 ## 0.11.0: Sua equipe, do seu jeito
 25/12/2026
 
