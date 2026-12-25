@@ -2,6 +2,11 @@
 
 Arquivos que o jogo instalado baixa para se atualizar.
 
+## 0.10.3: R1 Produções na porta
+25/12/2026
+
+- O jogo agora leva a assinatura da R1 Produções, na abertura e nos créditos
+
 ## 0.10.2: Tela mais livre no celular
 25/12/2026
 
