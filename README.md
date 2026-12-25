@@ -2,6 +2,14 @@
 
 Arquivos que o jogo instalado baixa para se atualizar.
 
+## 0.11.0: Sua equipe, do seu jeito
+25/12/2026
+
+- Três pessoas do bairro para cada vaga: umas são mais rápidas, outras mais simpáticas. Pague uma vez e reveze de graça
+- A padaria ganhou alguém para servir as mesas, e o dia pode terminar sem você em todos os andares
+- Ensine serviços novos: abrir as caixas, cuidar da horta e fazer a lista do atacado quando a loja fecha
+- No Atacado, um toque pede tudo o que falta nas prateleiras
+
 ## 0.10.3: R1 Produções na porta
 25/12/2026
 
