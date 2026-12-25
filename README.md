@@ -2,6 +2,19 @@
 
 Arquivos que o jogo instalado baixa para se atualizar.
 
+## 0.10.2: Tela mais livre no celular
+25/12/2026
+
+- No celular, a próxima meta e a aposta do dia aparecem, dão tempo de ler e saem da frente
+- Para rever a meta, abra o Mural, na aba Missões
+
+## 0.10.1: Sua loja vai com você
+24/12/2026
+
+- Em Opções, Levar minha loja cria um código: copie em um aparelho e cole no outro
+- O mesmo código serve de cópia de segurança
+- O jogo agora pode ser instalado no iPhone e no Android
+
 ## 0.10.0: O barzinho do porão
 24/12/2026
 
