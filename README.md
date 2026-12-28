@@ -2,6 +2,14 @@
 
 Arquivos que o jogo instalado baixa para se atualizar.
 
+## 0.13.0: Mais fácil começar, mais fácil decidir
+28/12/2026
+
+- No começo, a vó Filó dá uma instrução de cada vez, com contagem e um contorno mostrando onde tocar
+- O fim do dia conta quantas pessoas ficaram sem cada produto, por quê, e leva direto ao pedido ou ao preço
+- O cupom mostra o que a equipe fez, e o saldo ficou mais claro
+- Se um produto faltar por vários dias, o Mural sugere outra ideia além da meta
+
 ## 0.12.0: O bairro de olho na loja
 25/12/2026
 
