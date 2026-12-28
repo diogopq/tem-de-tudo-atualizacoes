@@ -2,6 +2,15 @@
 
 Arquivos que o jogo instalado baixa para se atualizar.
 
+## 0.14.0: Café da rua
+28/12/2026
+
+- Dona Cida quer juntar a rua em volta de uma mesa: uma história em três dias, com até três bandejas suas
+- Cada bandeja agrada a um vizinho, e a mesa aparece na calçada do jeito que você montou
+- No fim, uma foto da sua mesa vai para o Mural e para a parede, com um recado da vó Filó
+- No Atacado, a aba 7 dias mostra o que vendeu, o que faltou e o que acharam caro
+- Sair no meio do dia não apaga mais as vendas da conta, e a ajuda do atacado ficou mais justa
+
 ## 0.13.0: Mais fácil começar, mais fácil decidir
 28/12/2026
 
